@@ -1,0 +1,11 @@
+version: "3"
+services:
+  web:
+    build: ./app
+    ports:
+      - "5000:5000"
+    environment:
+      DB_HOST: YOUR_RDS_ENDPOINT
+      DB_USER: YOUR_DB_USER
+      DB_PASSWORD: YOUR_DB_PASSWORD
+      DB_NAME: blog_db
